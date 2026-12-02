@@ -1,10 +1,12 @@
-# LatchBioAgent
+# Latch Bio
+
+A Biorouter extension for Latch.
 
 Retired. This extension no longer calls Latch and only reports that it is retired. Remove it.
 
 Current version: **0.2.0**
 
-> **Retired.** LatchBioAgent was retired on 2026-11-22 and no longer calls any service. Why: It was a generic API wrapper that was never checked against a real Latch workspace, and no maintained replacement exists today. Use instead: Nothing in BAAM replaces it today. Ask for a rebuild on Latch's own Python SDK if you need it.
+> **Retired.** Latch Bio was retired on 2026-11-22 and no longer calls any service. Why: It was a generic API wrapper that was never checked against a real Latch workspace, and no maintained replacement exists today. Use instead: Nothing in BAAM replaces it today. Ask for a rebuild on Latch's own Python SDK if you need it.
 
 This is the final release of a retired Biorouter extension. It replaces every
 earlier tool with one, `latchbio_status`, which shows the notice above. It holds no
@@ -13,7 +15,7 @@ Biorouter once you no longer need the notice.
 
 ## Tools
 
-- `latchbio_status`: shows why LatchBioAgent was retired and what to use instead. It calls no service.
+- `latchbio_status`: shows why Latch Bio was retired and what to use instead. It calls no service.
 
 ## Bundled skills
 
